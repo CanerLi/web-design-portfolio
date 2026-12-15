@@ -1,0 +1,145 @@
+.resume-page {
+    margin: 0;
+    background: #faf8f4;
+    color: #25332d;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.site-header,
+.resume-grid,
+.site-footer {
+    width: min(70rem, calc(100% - 2rem));
+    margin-inline: auto;
+}
+
+.site-header,
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+}
+
+.site-header {
+    justify-content: space-between;
+    padding-block: 1rem;
+}
+
+.nav-links {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.site-header a {
+    color: inherit;
+}
+
+.site-name,
+.nav-links [aria-current="page"] {
+    font-weight: bold;
+}
+
+.resume-grid {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.resume-intro {
+    padding: 2rem;
+    background: #e5eee7;
+}
+
+.resume-intro h1 {
+    margin: 0;
+    font-family: Georgia, serif;
+    font-size: clamp(3rem, 8vw, 5rem);
+    line-height: 1.1;
+}
+
+.resume-sidebar,
+.resume-experience {
+    padding: 1.5rem;
+    background: #fff;
+}
+
+.resume-sidebar section + section,
+.resume-experience article + article {
+    margin-top: 1.5rem;
+}
+
+.site-footer {
+    margin-top: 2rem;
+    padding-block: 1rem;
+    border-top: 1px solid #cbd6ce;
+}
+
+@media (min-width: 48rem) {
+    .resume-grid {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    }
+
+    .resume-intro {
+        grid-column: 1 / -1;
+    }
+}
+.competition-page {
+    width: min(64rem, calc(100% - 2rem));
+    margin: 2rem auto;
+}
+
+.competition-page h1,
+.competition-card h2 {
+    font-family: Georgia, serif;
+    line-height: 1.15;
+}
+
+.competition-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin: 1.5rem 0 1rem;
+}
+
+.competition-nav a {
+    padding: 0.5rem 0.85rem;
+    border: 1px solid #3f6b56;
+    border-radius: 0.5rem;
+    color: #25332d;
+}
+
+.competition-slider {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 100%;
+    gap: 1rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+}
+
+.competition-card {
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid #cbd6ce;
+    border-radius: 0.75rem;
+    background: #fff;
+    scroll-snap-align: start;
+}
+
+.competition-card img {
+    display: block;
+    width: 100%;
+    height: clamp(10rem, 35vw, 23rem);
+    object-fit: contain;
+    background: #e5eee7;
+}
+
+.competition-content {
+    padding: 1.5rem;
+}
+
+.competition-meta {
+    color: #3f6b56;
+    font-weight: bold;
+}
