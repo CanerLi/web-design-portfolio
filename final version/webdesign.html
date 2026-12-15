@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caner (Alexandra) Li | Web Design Projects</title>
+    <link rel="stylesheet" href="css/styles.css">
+
+    <style>
+        .web-work {
+            width: 92%;
+            max-width: 68rem;
+            margin: 2rem auto;
+        }
+
+        .web-work h1,
+        .web-work h2 {
+            font-family: Georgia, serif;
+            line-height: 1.15;
+        }
+
+        .web-work>p {
+            max-width: 60ch;
+        }
+
+        .web-projects {
+            display: grid;
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .web-project {
+            padding: 1.5rem;
+            background-color: #fff;
+            border: 1px solid #cbd6ce;
+            border-top: 4px solid #3f6b56;
+            border-radius: 0.75rem;
+        }
+
+        .web-project img {
+            display: block;
+            width: 100%;
+            height: auto;
+            margin: 1rem 0;
+            border-radius: 0.5rem;
+        }
+
+        .web-tools {
+            color: #3f6b56;
+            font-weight: bold;
+        }
+
+        @media (min-width: 48rem) {
+            .web-projects {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+    </style>
+</head>
+
+<body class="resume-page">
+    <header class="site-header">
+        <a class="site-name" href="index.html">Alexandra’s Design Studio</a>
+
+        <nav aria-label="Main navigation">
+            <ul class="nav-links">
+                <li><a href="index.html">Resume</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="webdesign.html" aria-current="page">Web-design</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="web-work">
+        <h1>Web Design Projects</h1>
+        <p>Two projects from my NYU web design course. One helped me think
+            about how visitors move through a site. The other helped me
+            design layouts that work across screen sizes.</p>
+
+        <div class="web-projects">
+            <article class="web-project">
+                <h2>Second Chance Paws</h2>
+                <p class="web-tools">Bootstrap · HTML · CSS</p>
+
+                <h3>What I built</h3>
+                <p>I built a website for people considering dog adoption.
+                    The homepage introduces four topics, from deciding whether
+                    to adopt to finding ways to help a shelter.</p>
+
+                <h3>A design decision</h3>
+                <p>I gave the adoption checklist and the first-week guide
+                    their own pages. Someone deciding whether to adopt can
+                    start with the checklist, while someone bringing a dog
+                    home can go straight to the first-week guide.</p>
+
+                <h3>What I learned</h3>
+                <p>Writing a specific label like “Plan the First Week”
+                    helped me make the next step clearer for visitors.</p>
+                <img src="images/secondchance.png"
+                    alt="Second Chance Paws homepage showing four dog adoption and support topics">
+                <a href="https://i6.cims.nyu.edu/~cl7667/jquery/index.html">View Second Chance Paw</a>
+            </article>
+
+            <article class="web-project">
+                <h2>Responsive Game Website</h2>
+                <p class="web-tools">CSS Grid · Media Queries · HTML</p>
+
+                <h3>What I built</h3>
+                <p>I made a three-page website with a homepage, a game
+                    overview, and field notes. Each page gives visitors
+                    a different way to explore the project.</p>
+
+                <h3>A design decision</h3>
+                <p>I used CSS Grid to place related text and images side by
+                    side on wider screens. On smaller screens, I used a media
+                    query to stack the content so readers could follow it
+                    without scrolling sideways.</p>
+
+                <h3>What I learned</h3>
+                <p>Testing at different window widths helped me see where
+                    columns became too narrow and when the layout needed to
+                    switch to a single column.</p>
+                <img src="images/game.png"
+                    alt="game for peace website image">
+                <a href="https://i6.cims.nyu.edu/~cl7667/website2/index.html">View Game of Peace</a>
+            </article>
+        </div>
+    </main>
+
+   <footer class="site-footer">
+        <p>Caner (Alexandra) Li · NYU Web Design Portfolio</p>
+
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3023.4813848215936!2d-73.99979612383568!3d40.72943193654784!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c2599051b30887%3A0x6028dd2df0a0e9a2!2sElmer%20Holmes%20Bobst%20Library!5e0!3m2!1sen!2sus!4v1797301999804!5m2!1sen!2sus"
+            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        <button type="button" id="back-to-top">Back to top ↑</button>
+
+    </footer>
+    <script src="js/scrip.js"></script>
+</body>
+
+</html>
